@@ -1,0 +1,6 @@
+{
+  "name": "ترجمان AI",
+  "description": "تطبيق ترجمة الشاشة المباشرة والفورية للنصوص غير العربية إلى العربية عبر OpenRouter AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

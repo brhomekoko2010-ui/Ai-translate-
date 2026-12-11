@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ترجمان AI</string>
+    <string name="app_subtitle">مترجم الشاشة الفوري عبر OpenRouter</string>
+    <string name="notification_channel_name">الترجمة المباشرة للشاشة</string>
+    <string name="notification_channel_desc">إشعار مستمر أثناء مشاركة الشاشة والترجمة الفورية</string>
+    <string name="notification_title">ترجمان AI يعمل الآن</string>
+    <string name="notification_body">يتم رصد النصوص غير العربية وترجمتها فوراً إلى العربية</string>
+    <string name="action_stop_service">إيقاف</string>
+    <string name="action_pause_service">إيقاف مؤقت</string>
+    <string name="action_resume_service">استئناف</string>
+</resources>
